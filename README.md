@@ -1,5 +1,5 @@
 # ES3H3_ImageFilterApp
-BEng Final Year Coursework: Grade Pending
+BEng Final Year Coursework: 72
 
 ### Dependecies:
 MATLAB R2026,
